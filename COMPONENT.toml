@@ -1,0 +1,17 @@
+[component]
+name = "SigmaOS-runcon"
+tier = 2
+stability = "stable"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "runcon(1)-compatible run command with SELinux context"
+upstream = []
+
+[contract]
+provides = ["runcon"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "Maintained"
