@@ -23,3 +23,7 @@ cargo fmt --check
 ## Component notes
 
 - runcon(1)-compatible run command with SELinux context
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-runcon-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
