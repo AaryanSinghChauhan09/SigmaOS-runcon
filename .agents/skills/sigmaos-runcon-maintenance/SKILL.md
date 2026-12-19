@@ -1,6 +1,6 @@
 ---
 name: sigmaos-runcon-maintenance
-description: Maintain SigmaOS-runcon (system): runcon(1)-compatible run command with SELinux context
+description: "Maintain SigmaOS-runcon (system): runcon(1)-compatible run command with SELinux context"
 ---
 
 # SigmaOS-runcon Maintenance & Parity Skill
