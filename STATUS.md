@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  runcon
+- Provides:  `runcon`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
